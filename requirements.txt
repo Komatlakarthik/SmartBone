@@ -1,0 +1,14 @@
+# PyTorch: install the CUDA build first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.4
+numpy
+scipy
+scikit-image
+pillow
+nibabel
+SimpleITK
+pydicom
+plotly
+gradio>=5
+pyvista        # optional: desktop 3D viewer (infer.py --show)
+diffdrr        # optional: cone-beam DRRs (prepare_data.py --drr diffdrr)

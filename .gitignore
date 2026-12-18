@@ -1,0 +1,14 @@
+.venv/
+.venv_broken/
+__pycache__/
+data/
+runs/
+results/
+*.pt
+# the shipped, trained knee model (small, ~8 MB)
+!models/**/*.pt
+
+# third-party X-ray images (Radiopaedia / stock photos): not ours to redistribute
+test_images/
+demo_examples_knee/real_xray_*
+project_pics/02_result_real_xray.png
