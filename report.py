@@ -6,7 +6,7 @@ statistics, multi-view renders, slices, and a one-page summary image.
 """
 import argparse
 import json
-import time
+import time 
 from dataclasses import asdict
 from pathlib import Path
 
