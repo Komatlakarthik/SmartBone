@@ -1,0 +1,10 @@
+{
+  "name": "SMART BONE: AI 3D Bone Reconstruction",
+  "short_name": "SMART BONE",
+  "description": "3D bone reconstruction from two standard X-rays, with a built-in reliability check.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0e0f",
+  "theme_color": "#151516",
+  "icons": [{ "src": "/web/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
